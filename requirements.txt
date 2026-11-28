@@ -1,0 +1,8 @@
+streamlit>=1.38
+pandas>=2.2
+numpy>=1.26
+plotly>=5.22
+networkx>=3.2
+scikit-learn>=1.5
+fpdf2>=2.8
+pytest>=8.0
